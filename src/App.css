@@ -1,0 +1,16 @@
+
+/* src/index.css */
+/* -------------- */
+/* Basic reset and body styles for the whole app */
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #111827;           /* dark text */
+  background: #f3f4f6;  
+ 
+      /* light gray background */
+}
